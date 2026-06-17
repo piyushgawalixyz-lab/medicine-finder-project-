@@ -1,0 +1,16 @@
+print('''Medicine,Category,Stock,Demand
+Paracetamol,Painkiller,150,100
+Dolo650,Painkiller,50,80
+Crocin,Painkiller,20,90
+Aspirin,Painkiller,200,50
+Calpol,Painkiller,35,85
+Cetirizine,Allergy,60,70
+Azithromycin,Antibiotic,40,95
+Amoxicillin,Antibiotic,80,60
+Ibuprofen,Painkiller,120,75
+Metformin,Diabetes,90,55
+Insulin,Diabetes,30,100
+Omeprazole,Acidity,70,65
+Pantoprazole,Acidity,110,50
+VitaminC,Supplement,180,40
+Zincovit,Supplement,140,35''')
